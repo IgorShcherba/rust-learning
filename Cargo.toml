@@ -1,3 +1,3 @@
 [workspace]
 resolver = "2"
-members = ["hello_cargo", "guessing_game", "data_types", "functions", "control-flow"]
+members = ["hello_cargo", "guessing_game", "data_types", "functions", "control-flow", "ownership"]
